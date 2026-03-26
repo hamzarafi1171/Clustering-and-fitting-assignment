@@ -1,1 +1,117 @@
-You will need to replace this file with your actual data, keep the filename the same.
+country,region,gdp_per_capita,co2_per_capita,life_expectancy,population
+Afghanistan,Asia,507.1,0.3,64.5,38928000
+Albania,Europe,5269.6,1.8,78.6,2838000
+Algeria,Africa,3691.0,3.9,76.9,43851000
+Angola,Africa,2819.8,0.7,61.2,32866000
+Argentina,Americas,10023.4,4.3,76.7,45376000
+Armenia,Europe,4268.5,2.1,75.1,2963000
+Australia,Oceania,54907.2,15.1,83.4,25693000
+Austria,Europe,50277.0,7.4,81.8,9006000
+Azerbaijan,Asia,4794.5,3.8,73.0,10139000
+Bangladesh,Asia,1968.0,0.5,72.6,164689000
+Belarus,Europe,6329.6,6.3,74.6,9450000
+Belgium,Europe,46420.0,8.2,81.9,11590000
+Bolivia,Americas,3552.1,1.8,71.5,11673000
+Bosnia,Europe,5867.9,5.6,77.4,3281000
+Botswana,Africa,7960.7,2.8,69.6,2588000
+Brazil,Americas,8717.0,2.3,75.9,212559000
+Bulgaria,Europe,9994.5,6.4,75.3,6520000
+Burkina Faso,Africa,772.8,0.2,61.6,21510000
+Cambodia,Asia,1512.6,0.7,69.8,16718000
+Cameroon,Africa,1499.3,0.4,59.3,26546000
+Canada,Americas,46194.7,14.9,82.7,37742000
+Chile,Americas,15345.2,4.6,80.2,19116000
+China,Asia,10261.7,7.4,77.3,1439323000
+Colombia,Americas,6427.0,1.8,77.1,50883000
+Congo DR,Africa,565.0,0.0,60.7,89561000
+Costa Rica,Americas,11834.3,1.7,80.3,5094000
+Croatia,Europe,15617.9,4.0,78.1,4105000
+Cuba,Americas,8822.0,2.1,78.8,11326000
+Czech Republic,Europe,23490.0,9.5,79.4,10709000
+Denmark,Europe,60170.0,5.8,81.3,5792000
+Dominican Republic,Americas,8142.7,2.3,74.0,10847000
+Ecuador,Americas,6018.8,2.6,77.0,17643000
+Egypt,Africa,3019.0,2.3,72.0,102334000
+El Salvador,Americas,3798.3,1.1,73.3,6486000
+Ethiopia,Africa,856.0,0.1,66.6,114964000
+Finland,Europe,49853.0,7.7,81.7,5540000
+France,Europe,40493.9,4.5,82.7,67391000
+Georgia,Asia,4279.8,2.5,74.0,3714000
+Germany,Europe,46468.0,8.4,81.3,83784000
+Ghana,Africa,2202.3,0.5,64.1,31073000
+Greece,Europe,18064.5,5.5,82.2,10718000
+Guatemala,Americas,4549.7,1.0,74.3,17916000
+Guinea,Africa,931.4,0.3,61.6,13132000
+Honduras,Americas,2405.0,1.2,75.3,9905000
+Hungary,Europe,16477.7,4.6,76.7,9660000
+India,Asia,2099.6,1.9,69.7,1380004000
+Indonesia,Asia,4135.6,2.0,71.7,273524000
+Iran,Asia,5628.0,8.1,76.7,83993000
+Iraq,Asia,5765.2,4.7,70.6,40222000
+Ireland,Europe,78660.0,7.5,82.3,4937000
+Israel,Asia,43641.0,6.4,82.6,8655000
+Italy,Europe,31715.0,5.5,83.5,60462000
+Japan,Asia,40247.0,8.6,84.3,126476000
+Jordan,Asia,4278.0,2.4,74.8,10203000
+Kazakhstan,Asia,9057.0,15.0,73.6,18775000
+Kenya,Africa,1838.6,0.4,66.7,53771000
+Kuwait,Asia,28384.0,25.7,75.5,4271000
+Laos,Asia,2567.1,0.9,67.9,7276000
+Lebanon,Asia,7463.5,4.3,78.9,6825000
+Libya,Africa,6573.4,9.9,73.1,6871000
+Malaysia,Asia,11414.2,8.0,76.2,32366000
+Mali,Africa,861.8,0.1,59.3,20251000
+Mexico,Americas,9926.1,3.8,75.1,128933000
+Morocco,Africa,3203.9,1.8,76.7,36911000
+Mozambique,Africa,467.1,0.3,60.9,31255000
+Myanmar,Asia,1400.2,0.6,67.1,54410000
+Nepal,Asia,1071.2,0.5,70.8,29137000
+Netherlands,Europe,52447.0,9.2,82.3,17441000
+New Zealand,Oceania,42169.0,7.1,82.3,5002000
+Nicaragua,Americas,1905.0,0.9,74.5,6624000
+Niger,Africa,554.6,0.1,62.4,24207000
+Nigeria,Africa,2229.9,0.6,54.7,206140000
+Norway,Europe,75420.0,8.2,82.8,5421000
+Pakistan,Asia,1193.7,1.0,67.3,220893000
+Panama,Americas,14617.0,2.7,78.5,4315000
+Paraguay,Americas,5371.5,1.2,74.3,7133000
+Peru,Americas,6977.0,2.0,76.7,32972000
+Philippines,Asia,3485.2,1.1,71.2,109581000
+Poland,Europe,15656.0,8.3,78.5,37847000
+Portugal,Europe,23143.0,4.5,81.9,10197000
+Qatar,Asia,52751.0,32.7,80.2,2882000
+Romania,Europe,12919.0,3.9,75.7,19237000
+Russia,Europe,10126.7,11.4,73.2,145934000
+Saudi Arabia,Asia,23139.9,18.6,75.5,34814000
+Senegal,Africa,1430.5,0.6,67.9,16744000
+Serbia,Europe,7672.6,5.3,76.0,6944000
+Singapore,Asia,65233.3,8.4,83.6,5851000
+Slovakia,Europe,19154.0,6.1,77.8,5460000
+Slovenia,Europe,26235.0,6.7,81.5,2079000
+Somalia,Africa,309.0,0.1,57.4,15893000
+South Africa,Africa,6001.4,8.1,64.1,59309000
+South Korea,Asia,31631.5,11.5,83.0,51269000
+Spain,Europe,29614.9,5.3,83.6,46755000
+Sri Lanka,Asia,3852.0,0.9,77.0,21413000
+Sudan,Africa,441.5,0.4,65.5,43850000
+Sweden,Europe,52274.0,4.2,82.7,10099000
+Switzerland,Europe,82839.0,4.3,83.8,8655000
+Syria,Asia,2807.0,1.6,72.7,17501000
+Taiwan,Asia,28306.0,11.5,80.9,23568000
+Tanzania,Africa,1076.9,0.2,65.5,59734000
+Thailand,Asia,7808.0,4.0,77.2,69800000
+Tunisia,Africa,3447.9,2.8,76.7,11819000
+Turkey,Asia,9126.9,4.8,77.7,84339000
+Turkmenistan,Asia,6967.1,12.1,68.4,6031000
+Uganda,Africa,794.0,0.1,63.4,45741000
+Ukraine,Europe,3659.0,4.7,72.1,43734000
+United Arab Emirates,Asia,37226.0,20.0,77.9,9771000
+United Kingdom,Europe,42354.0,5.3,81.4,67886000
+United States,Americas,63543.6,14.2,78.9,331003000
+Uruguay,Americas,16190.0,2.0,77.9,3474000
+Uzbekistan,Asia,1724.8,3.7,71.7,33469000
+Venezuela,Americas,3374.0,5.2,72.1,28436000
+Vietnam,Asia,2785.9,2.5,75.4,97339000
+Yemen,Asia,696.3,0.9,66.1,29826000
+Zambia,Africa,1305.3,0.4,63.9,18384000
+Zimbabwe,Africa,1463.8,0.9,61.5,14863000
